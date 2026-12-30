@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0682-baseball-game) |
 | [0912-sort-an-array](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0912-sort-an-array) |
+| [1480-running-sum-of-1d-array](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/1480-running-sum-of-1d-array) |
 ## Merge Sort
 |  |
 | ------- |
