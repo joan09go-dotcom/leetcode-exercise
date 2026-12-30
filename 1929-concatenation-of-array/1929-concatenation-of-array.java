@@ -1,12 +1,11 @@
+import java.util.Arrays;
 class Solution {
     public int[] getConcatenation(int[] nums) {
-        int[]ans = new int[2*nums.length];
-
+        int newSize = nums.length*2;
+        int[] newNums = Arrays.copyOf(nums, newSize);
         for (int i = 0; i < nums.length; i++){
-                ans[i] = nums [i];
-                ans[i + nums.length] = nums [i];
+            newNums[i + nums.length] = nums[i];
         }
-
-        return ans;
+        return newNums;
     }
 }
