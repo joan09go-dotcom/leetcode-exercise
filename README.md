@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -92,11 +93,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/joan09go-dotcom/LeetCode_Journey/tree/master/0912-sort-an-array) |
